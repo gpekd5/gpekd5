@@ -65,9 +65,9 @@
 ### Recent Posts
 
 <!-- BLOG-POST-LIST:START -->
-- [[Mini Project - MES #01] 프로젝트 시작](https://velog.io/@gpekd5/Mini-Project-MES-01-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%8B%9C%EC%9E%91)
-- [[후속 작업 #8] AI Moderation 효율화 #5 - 반복 Prompt 비용 개선과 Kafka Poll-Batch 최종 선정](https://velog.io/@gpekd5/%ED%9B%84%EC%86%8D-%EC%9E%91%EC%97%85-8-AI-Moderation-%ED%9A%A8%EC%9C%A8%ED%99%94-5-%EB%B0%98%EB%B3%B5-Prompt-%EB%B9%84%EC%9A%A9-%EA%B0%9C%EC%84%A0%EA%B3%BC-Kafka-Poll-Batch-%EC%B5%9C%EC%A2%85-%EC%84%A0%EC%A0%95)
-- [[후속 작업 #7] AI Moderation 효율화 #4 - Kafka Poll-Batch 구현과 Size/Time-Batch 비교](https://velog.io/@gpekd5/%ED%9B%84%EC%86%8D-%EC%9E%91%EC%97%85-7-AI-Moderation-%ED%9A%A8%EC%9C%A8%ED%99%94-4-Kafka-Poll-Batch-%EA%B5%AC%ED%98%84%EA%B3%BC-SizeTime-Batch-%EB%B9%84%EA%B5%90)
+- [[Mini Project - MES #05] Hibernate ddl-auto와 Enum 변경에 따른 스키마 불일치](https://velog.io/@gpekd5/Mini-Project-MES-05-Hibernate-ddl-auto%EC%99%80-Enum-%EB%B3%80%EA%B2%BD%EC%97%90-%EB%94%B0%EB%A5%B8-%EC%8A%A4%ED%82%A4%EB%A7%88-%EB%B6%88%EC%9D%BC%EC%B9%98)
+- [[Mini Project - MES #04] 트랜잭션 격리 수준 비교 및 READ_COMMITTED 선정](https://velog.io/@gpekd5/Mini-Project-MES-04-%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98-%EA%B2%A9%EB%A6%AC-%EC%88%98%EC%A4%80-%EB%B9%84%EA%B5%90-%EB%B0%8F-READCOMMITTED-%EC%84%A0%EC%A0%95)
+- [[Mini Project - MES #03] 비관적 락을 활용한 생산 데이터 정합성 관리](https://velog.io/@gpekd5/Mini-Project-MES-03-%EB%B9%84%EA%B4%80%EC%A0%81-%EB%9D%BD%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%83%9D%EC%82%B0-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%A0%95%ED%95%A9%EC%84%B1-%EA%B4%80%EB%A6%AC)
 <!-- BLOG-POST-LIST:END -->
 
 ---
